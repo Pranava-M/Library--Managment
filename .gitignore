@@ -1,0 +1,7 @@
+out/
+data/
+data-test/
+logs/
+exports/
+backups/
+sources.txt
