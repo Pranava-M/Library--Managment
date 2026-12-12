@@ -285,3 +285,10 @@ then open http://localhost:8081.
 **The browser shows a directory listing instead of the app** — you opened the folder
 with Live Server or a file:// path. The app must be served by its own Java server:
 run `run-web.bat` and open the address it prints.
+
+---
+
+### Author
+
+**Pranav Machireddy** — B.Tech Computer Science and Engineering, Amrita Vishwa Vidyapeetham  
+[Portfolio](https://pranav-machireddy.netlify.app) · [LinkedIn](https://www.linkedin.com/in/pranav-machireddy-554163311) · [GitHub](https://github.com/Pranava-M)
