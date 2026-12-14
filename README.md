@@ -7,7 +7,6 @@ It has **no external dependencies at all**: no Maven, no Gradle, no Spring, no T
 no MySQL, no JAR files to download. If you have a JDK installed, it runs.
 
 ---
-
 ## 1. How to run it
 
 ### Browser interface (recommended)
