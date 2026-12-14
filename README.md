@@ -52,6 +52,7 @@ java -cp out com.library.LibraryApplication
 **Windows Command Prompt:**
 
 ```
+
 mkdir out
 dir /s /b src\*.java > sources.txt
 javac -d out @sources.txt
