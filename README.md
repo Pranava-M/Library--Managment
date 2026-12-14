@@ -14,6 +14,7 @@ no MySQL, no JAR files to download. If you have a JDK installed, it runs.
 **Windows** — double-click `run-web.bat`
 **macOS / Linux** — `./run-web.sh`
 
+
 It compiles the project, starts a small web server and opens
 **http://localhost:8080** in your browser. Keep the terminal window open while you
 use it; press Ctrl+C there to stop the server. To use a different port:
